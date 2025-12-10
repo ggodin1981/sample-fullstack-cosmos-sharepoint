@@ -160,14 +160,3 @@ The file `backend-api/Integrations/SharePointService.cs` contains a **sample ser
   - Use `ClientSecretCredential` or `On-Behalf-Of` flow
   - Inject `GraphServiceClient` and call this service from an endpoint
 
-This is enough to **demonstrate knowledge** of SharePoint / Office 365 integration for the job application.
-
----
-
-## 6. How to Present This Project in Your Application
-
-You can describe this project in a short paragraph:
-
-> _“I built a sample full-stack inventory application using .NET 8 Minimal API with Azure Cosmos DB for CRUD operations, a React + TypeScript dashboard with a modern UI, a Cloudflare Worker used as an edge proxy to the Azure API, and a Microsoft Graph-based SharePoint integration service. This project showcases my experience with C#, Azure, React/TypeScript, Cloudflare, and Office 365/SharePoint.”_
-
-You can also push this to GitHub and send the repository link as your **Sample Work**.
